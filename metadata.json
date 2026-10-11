@@ -1,0 +1,6 @@
+{
+  "name": "GitHub 代码分析可视化工具",
+  "description": "输入 GitHub 项目链接，解析并以树形图展示文件层级，支持代码语法高亮、AI 智能架构分析、主入口深度研判、关键子函数调用全景图以及全流程工作日志与请求报文查看。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
