@@ -1,20 +1,24 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Github 代码分析工具
+## 项目介绍
+纯 Web 端项目，用户首页输入一个仓库地址，调用 AI 分析项目的主要核心流程，在分析页面以面板的形式展示【分析过程】、【文件列表】、【代码展示区】、【经过AI分析后的代码树状全景图】，价值就是快速了解一个项目，梳理核心流程
 
-# Run and deploy your AI Studio app
+## 技术栈
+- Next.js
+- TailwindCSS
+- Vite
+- TypeScript
 
-This contains everything you need to run your app locally.
+## 快速启动
+```bash
+# 克隆项目
+git clone https://gitee.com/yinzhengnan/hub_map.git
+# 安装依赖
+npm install
+# 在 .env 中配置 API 参数（样例参考 .env.example）
+# 启动
+npm run dev
+```
+访问：http://localhost:3000
 
-View your app in AI Studio: https://ai.studio/apps/3ae06764-c7ca-425c-af92-f44a8413f967
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+![alt text](image.png)
+![alt text](image-1.png)
